@@ -1,0 +1,73 @@
+Total <a> tags on page: 112
+
+--- First 30 <a> tags ---
+[0] href="https://www.google.com/maps/place/Roasters+Specialty+Coffee+House+JBR+%26+NFT+Gallery/data=!4m7!3m6!" aria-label="Roasters Specialty Coffee House JBR & NFT Gallery" class="hfpxzc"
+[1] href="https://www.google.com/viewer/chooseprovider?mid=/g/11sx3wxg_w&g2lbs=AIBNGdWtGcJ82PzjFOHj6-Ji8jI4jH_" aria-label="" class="A1zNzb"
+[2] href="https://www.google.com/maps/place/Black+Sheep+Coffee/data=!4m7!3m6!1s0x3e5f69ba5d2a6265:0x9353565eac" aria-label="Black Sheep Coffee" class="hfpxzc"
+[3] href="https://www.google.com/viewer/chooseprovider?mid=/g/11vs364pn7&g2lbs=AIBNGdXMUcS9hRcbHYIj4qQqjY7JMH7" aria-label="" class="A1zNzb"
+[4] href="https://www.google.com/maps/place/Forever+Rose+Cafe+-+Best+Coffee+Shop+in+Dubai/data=!4m7!3m6!1s0x3e" aria-label="Forever Rose Cafe - Best Coffee Shop in Dubai" class="hfpxzc"
+[5] href="https://www.google.com/viewer/chooseprovider?mid=/g/11hst9n3dz&g2lbs=AIBNGdVv5wUKZz15smOFYIRn3iUqBI0" aria-label="" class="A1zNzb"
+[6] href="https://www.google.com/maps/place/Arto+Coffee/data=!4m7!3m6!1s0x3e5f4282829df7df:0x57e09f4cc0de1d6f!" aria-label="Arto Coffee" class="hfpxzc"
+[7] href="https://www.google.com/viewer/chooseprovider?mid=/g/11bbwmzskj&g2lbs=AIBNGdVyF19UOvvyHeejl9j-W-WVVaH" aria-label="" class="A1zNzb"
+[8] href="https://www.google.com/maps/place/BRIX+Caf%C3%A9/data=!4m7!3m6!1s0x3e5f43aff1ecda49:0xf6f133debbd6be" aria-label="BRIX Café" class="hfpxzc"
+[9] href="https://www.google.com/viewer/chooseprovider?mid=/g/11kryf_0nz&g2lbs=AIBNGdVAwovScPtxYXHvwf81827gPTK" aria-label="" class="A1zNzb"
+[10] href="https://www.google.com/maps/place/The+Coffee/data=!4m7!3m6!1s0x3e5f697041f2686b:0xf33ab9cb4b4f66d8!8" aria-label="The Coffee" class="hfpxzc"
+[11] href="https://www.google.com/maps/place/Caffeine+and+Culture+Cafe/data=!4m7!3m6!1s0x3e5f6973fe2975cb:0xb76" aria-label="Caffeine and Culture Cafe" class="hfpxzc"
+[12] href="https://www.google.com/viewer/chooseprovider?mid=/g/11hhm0fr8h&g2lbs=AIBNGdVb9QOhsbIzGeVqFN2892u0v5V" aria-label="" class="A1zNzb"
+[13] href="https://www.google.com/maps/place/Joe%27s+Caf%C3%A9+Dubai/data=!4m7!3m6!1s0x3e5f682830000001:0xc9f4a" aria-label="Joe's Café Dubai" class="hfpxzc"
+[14] href="https://www.google.com/maps/reserve/v/dine/c/7uWV3dEgLY0?source=pa&opi=79508299&hl=en-US&gei=nsiiaaz" aria-label="" class="A1zNzb"
+[15] href="https://www.google.com/viewer/chooseprovider?mid=/g/12hkn5r_g&g2lbs=AIBNGdVNDcBqEEE96cTTgAIa4OGLNshe" aria-label="" class="A1zNzb"
+[16] href="https://www.google.com/maps/place/The+Espresso+Lab+-+D3/data=!4m7!3m6!1s0x3e5f428f5b0c1227:0x9ae31a5" aria-label="The Espresso Lab - D3" class="hfpxzc"
+[17] href="https://www.google.com/maps/place/Luna+Coffee/data=!4m7!3m6!1s0x3e5f430211fd85b9:0x96f87928c88ef702!" aria-label="Luna Coffee" class="hfpxzc"
+[18] href="https://www.google.com/viewer/chooseprovider?mid=/g/11y57gw0sg&g2lbs=AIBNGdUwFlnG6l29smCnKmbRG3X9FBc" aria-label="" class="A1zNzb"
+[19] href="https://www.google.com/maps/place/Stomping+Grounds/data=!4m7!3m6!1s0x3e5f42455912fc33:0xe4720c1dd329" aria-label="Stomping Grounds" class="hfpxzc"
+[20] href="https://www.google.com/viewer/chooseprovider?mid=/g/11bv1ck2pt&g2lbs=AIBNGdVX5_pTQHPYYj0tx7ADD_Wikr1" aria-label="" class="A1zNzb"
+[21] href="https://www.google.com/maps/place/One+Life+Kitchen+and+Caf%C3%A9+%28d3%29/data=!4m7!3m6!1s0x3e5f6811" aria-label="One Life Kitchen and Café (d3)" class="hfpxzc"
+[22] href="https://www.google.com/viewer/chooseprovider?mid=/g/11cm05ph64&g2lbs=AIBNGdUGBrz0nKgQKKCnYvxpN0FwCxH" aria-label="" class="A1zNzb"
+[23] href="https://www.google.com/maps/place/Cafe+Rider+Custom/data=!4m7!3m6!1s0x3e5f6be83270099d:0xf5e7685c993" aria-label="Cafe Rider Custom" class="hfpxzc"
+[24] href="https://www.google.com/maps/place/THE+SIX+Board+Game+Cafe+-+DOWNTOWN/data=!4m7!3m6!1s0x3e5f434f98ae4" aria-label="THE SIX Board Game Cafe - DOWNTOWN" class="hfpxzc"
+[25] href="https://www.google.com/viewer/chooseprovider?mid=/g/11h1dlb4ht&g2lbs=AIBNGdUZWJ8UX5eSIwIE5cR5TQcKjkj" aria-label="" class="A1zNzb"
+[26] href="https://www.google.com/maps/place/The+Coffee+Lab+-+Specialty+Coffee+Roasters/data=!4m7!3m6!1s0x3e5f4" aria-label="The Coffee Lab - Specialty Coffee Roasters" class="hfpxzc"
+[27] href="https://www.google.com/viewer/chooseprovider?mid=/g/11f1zlnlpc&g2lbs=AIBNGdX64hRVcrLWbkF1dDCVNYkMVX8" aria-label="" class="A1zNzb"
+[28] href="https://www.google.com/maps/place/TEN+11+%28The+Dubai+Mall%29/data=!4m7!3m6!1s0x3e5f4340e4091533:0x3" aria-label="TEN 11 (The Dubai Mall)" class="hfpxzc"
+[29] href="https://www.google.com/maps/reserve/v/dine/c/iUeXmoofRyU?source=pa&opi=79508299&hl=en-US&gei=nsiiaaz" aria-label="" class="A1zNzb"
+
+--- Selector counts ---
+a[href*="/maps/place/"]: 56
+a[href*="maps/place"]: 56
+a.hfpxzc: 56
+a[aria-label]: 58
+div.Nv2PK: 56
+div[jsaction*="mouseover"]: 72
+[role="feed"]: 1
+[role="feed"] > div: 114
+.m6QErb.DxyBCb: 2
+div.m6QErb div.Nv2PK: 56
+a[jsaction]: 110
+div[role="article"]: 56
+
+--- <a> tags with aria-label ---
+[0] label="Roasters Specialty Coffee House JBR & NFT Gallery" href="https://www.google.com/maps/place/Roasters+Specialty+Coffee+House+JBR+%26+NFT+Gallery/data=!4m7!3m6!1s0x3e5f137c27d2f3e1" class="hfpxzc"
+[1] label="Black Sheep Coffee" href="https://www.google.com/maps/place/Black+Sheep+Coffee/data=!4m7!3m6!1s0x3e5f69ba5d2a6265:0x9353565eaca81295!8m2!3d25.1966" class="hfpxzc"
+[2] label="Forever Rose Cafe - Best Coffee Shop in Dubai" href="https://www.google.com/maps/place/Forever+Rose+Cafe+-+Best+Coffee+Shop+in+Dubai/data=!4m7!3m6!1s0x3e5f43744dd68415:0xa0e" class="hfpxzc"
+[3] label="Arto Coffee" href="https://www.google.com/maps/place/Arto+Coffee/data=!4m7!3m6!1s0x3e5f4282829df7df:0x57e09f4cc0de1d6f!8m2!3d25.1972753!4d5" class="hfpxzc"
+[4] label="BRIX Café" href="https://www.google.com/maps/place/BRIX+Caf%C3%A9/data=!4m7!3m6!1s0x3e5f43aff1ecda49:0xf6f133debbd6bed6!8m2!3d25.2099358!" class="hfpxzc"
+[5] label="The Coffee" href="https://www.google.com/maps/place/The+Coffee/data=!4m7!3m6!1s0x3e5f697041f2686b:0xf33ab9cb4b4f66d8!8m2!3d25.1941958!4d55" class="hfpxzc"
+[6] label="Caffeine and Culture Cafe" href="https://www.google.com/maps/place/Caffeine+and+Culture+Cafe/data=!4m7!3m6!1s0x3e5f6973fe2975cb:0xb7668eb282cec023!8m2!3d" class="hfpxzc"
+[7] label="Joe's Café Dubai" href="https://www.google.com/maps/place/Joe%27s+Caf%C3%A9+Dubai/data=!4m7!3m6!1s0x3e5f682830000001:0xc9f4a9e604dc9cb8!8m2!3d25" class="hfpxzc"
+[8] label="The Espresso Lab - D3" href="https://www.google.com/maps/place/The+Espresso+Lab+-+D3/data=!4m7!3m6!1s0x3e5f428f5b0c1227:0x9ae31a5b0369e73a!8m2!3d25.1" class="hfpxzc"
+[9] label="Luna Coffee" href="https://www.google.com/maps/place/Luna+Coffee/data=!4m7!3m6!1s0x3e5f430211fd85b9:0x96f87928c88ef702!8m2!3d25.1980345!4d5" class="hfpxzc"
+[10] label="Stomping Grounds" href="https://www.google.com/maps/place/Stomping+Grounds/data=!4m7!3m6!1s0x3e5f42455912fc33:0xe4720c1dd3297fbf!8m2!3d25.223111" class="hfpxzc"
+[11] label="One Life Kitchen and Café (d3)" href="https://www.google.com/maps/place/One+Life+Kitchen+and+Caf%C3%A9+%28d3%29/data=!4m7!3m6!1s0x3e5f68114ef16eeb:0xcbc30e83c" class="hfpxzc"
+[12] label="Cafe Rider Custom" href="https://www.google.com/maps/place/Cafe+Rider+Custom/data=!4m7!3m6!1s0x3e5f6be83270099d:0xf5e7685c9938335d!8m2!3d25.11781" class="hfpxzc"
+[13] label="THE SIX Board Game Cafe - DOWNTOWN" href="https://www.google.com/maps/place/THE+SIX+Board+Game+Cafe+-+DOWNTOWN/data=!4m7!3m6!1s0x3e5f434f98ae42f7:0x40b6399f52600c" class="hfpxzc"
+[14] label="The Coffee Lab - Specialty Coffee Roasters" href="https://www.google.com/maps/place/The+Coffee+Lab+-+Specialty+Coffee+Roasters/data=!4m7!3m6!1s0x3e5f430cc594530d:0xb61f61" class="hfpxzc"
+[15] label="TEN 11 (The Dubai Mall)" href="https://www.google.com/maps/place/TEN+11+%28The+Dubai+Mall%29/data=!4m7!3m6!1s0x3e5f4340e4091533:0x3994c624d8ef06c0!8m2!" class="hfpxzc"
+[16] label="Roast Speciality Coffee, Marina" href="https://www.google.com/maps/place/Roast+Speciality+Coffee,+Marina/data=!4m7!3m6!1s0x3e5f13b005a6a6d3:0xd258579e2056561a!" class="hfpxzc"
+[17] label="Dark Door - Speciality Coffee | Dubai" href="https://www.google.com/maps/place/Dark+Door+-+Speciality+Coffee+%7C+Dubai/data=!4m7!3m6!1s0x3e5f43c65da50d47:0x9557ff9dd" class="hfpxzc"
+[18] label="Nargileci Eleven Cafe" href="https://www.google.com/maps/place/Nargileci+Eleven+Cafe/data=!4m7!3m6!1s0x3e5f6b91a5a705bb:0xe09980c83908fb0c!8m2!3d25.0" class="hfpxzc"
+[19] label="Peet’s Coffee - Dubai Mall, Fashion Avenue" href="https://www.google.com/maps/place/Peet%E2%80%99s+Coffee+-+Dubai+Mall,+Fashion+Avenue/data=!4m7!3m6!1s0x3e5f434bbfb5d8b1:" class="hfpxzc"
+
+--- Left panel children ---
+Panel found: class="m6QErb WNBkOb XiKgde "
+Direct children: 0

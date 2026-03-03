@@ -1,0 +1,22 @@
+Total <a> tags on page: 0
+
+--- First 30 <a> tags ---
+
+--- Selector counts ---
+a[href*="/maps/place/"]: 0
+a[href*="maps/place"]: 0
+a.hfpxzc: 0
+a[aria-label]: 0
+div.Nv2PK: 0
+div[jsaction*="mouseover"]: 0
+[role="feed"]: 0
+[role="feed"] > div: 0
+.m6QErb.DxyBCb: 0
+div.m6QErb div.Nv2PK: 0
+a[jsaction]: 0
+div[role="article"]: 0
+
+--- <a> tags with aria-label ---
+
+--- Left panel children ---
+No .m6QErb panel found

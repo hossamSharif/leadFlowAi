@@ -1,0 +1,75 @@
+Total <a> tags on page: 46
+
+--- First 30 <a> tags ---
+[0] href="https://www.google.com/maps/place/MYAZU+Riyadh/data=!4m7!3m6!1s0x3e2f030b790b8bf1:0x74edaa5821a6451!" aria-label="MYAZU Riyadh" class="hfpxzc"
+[1] href="https://www.google.com/maps/place/Zafran+Indian+Kitchen+-+The+View+Mall/data=!4m7!3m6!1s0x3e2f03cd67" aria-label="Zafran Indian Kitchen - The View Mall" class="hfpxzc"
+[2] href="https://www.google.com/viewer/chooseprovider?mid=/g/11p_4lypcs&g2lbs=AIBNGdVv6NtRcaL74Mwnly1Re4ZkwBT" aria-label="" class="A1zNzb"
+[3] href="https://www.google.com/maps/place/TOKYO/data=!4m7!3m6!1s0x3e2f02e7e92f9175:0xa66ba432db34a482!8m2!3d" aria-label="TOKYO" class="hfpxzc"
+[4] href="https://www.google.com/maps/place/Lusin+Restaurant/data=!4m7!3m6!1s0x3e2f033b13274273:0xb625d90cca13" aria-label="Lusin Restaurant" class="hfpxzc"
+[5] href="https://www.google.com/viewer/chooseprovider?mid=/g/113hzfkwn&g2lbs=AIBNGdViluR0Z0FIbuo4xN544MSkMy-V" aria-label="" class="A1zNzb"
+[6] href="https://www.google.com/maps/place/Tilia+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%AA%D9%8A%D9%84%D9%8A" aria-label="Tilia Restaurant مطعم تيليا" class="hfpxzc"
+[7] href="https://www.google.com/viewer/chooseprovider?mid=/g/11sc2_c034&g2lbs=AIBNGdWWbaXSG0UA0z_5nVr-7P429Z4" aria-label="" class="A1zNzb"
+[8] href="https://www.google.com/maps/place/JW+Steakhouse/data=!4m7!3m6!1s0x3e2ee312daa8c5df:0x68fa4d7bb60b478" aria-label="JW Steakhouse" class="hfpxzc"
+[9] href="https://www.google.com/maps/place/La+Brasserie+%D9%84%D8%A7%D8%A8%D8%B1%D8%A7%D8%B3%D9%8A%D8%B1%D9%8" aria-label="La Brasserie لابراسيري" class="hfpxzc"
+[10] href="https://www.google.com/maps/place/Yauatcha+Riyadh/data=!4m7!3m6!1s0x3e2f036f64352a5f:0x8382559aace18" aria-label="Yauatcha Riyadh" class="hfpxzc"
+[11] href="https://www.google.com/viewer/chooseprovider?mid=/g/11fphqlh7j&g2lbs=AIBNGdW_F8R3Fg3Ry-weAeziI_9ZrzS" aria-label="" class="A1zNzb"
+[12] href="https://www.google.com/maps/place/The+Med+Restaurant+-+Cantonal+Hotel+by+Warwick+Riyadh/data=!4m7!3m" aria-label="The Med Restaurant - Cantonal Hotel by Warwick Riyadh" class="hfpxzc"
+[13] href="https://www.google.com/maps/place/Zafran+Indian+Kitchen+-+Turki+Square/data=!4m7!3m6!1s0x3e2f1cad80c" aria-label="Zafran Indian Kitchen - Turki Square" class="hfpxzc"
+[14] href="https://www.google.com/viewer/chooseprovider?mid=/g/11gdgd52lh&g2lbs=AIBNGdXeexhO0jj6u0PbsaQA0eU7xuO" aria-label="" class="A1zNzb"
+[15] href="https://www.google.com/maps/place/PORTERHOUSE/data=!4m7!3m6!1s0x3e2f0330c7a49039:0xdf3f894ad9ddeb30!" aria-label="PORTERHOUSE" class="hfpxzc"
+[16] href="https://www.google.com/viewer/chooseprovider?mid=/g/11fxvylmzp&g2lbs=AIBNGdVBkjm9vnriuS4H-Lihrf_lxrr" aria-label="" class="A1zNzb"
+[17] href="https://www.google.com/maps/place/Al+Orjouan/data=!4m7!3m6!1s0x3e2f1c623d7139b9:0xa1b8bc81e4082312!8" aria-label="Al Orjouan" class="hfpxzc"
+[18] href="https://www.google.com/maps/place/JW+Glass+Garden/data=!4m7!3m6!1s0x3e2ee38c765cf9e5:0xcdc0cca4defe3" aria-label="JW Glass Garden" class="hfpxzc"
+[19] href="https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%81%D9%8A%D8%B4+%D9%81%D9%83%D8%AA%D9%" aria-label="مطعم فيش فكتوري للمأكولات البحرية‎" class="hfpxzc"
+[20] href="https://www.google.com/viewer/chooseprovider?mid=/g/11n00g0vn9&g2lbs=AIBNGdWaOc8Vehe7YNckmriebhVD4OD" aria-label="" class="A1zNzb"
+[21] href="https://www.google.com/maps/place/Wildfire+Brazilian+Steakhouse+%D9%88%D8%A7%D9%8A%D9%84%D8%AF%D9%81" aria-label="Wildfire Brazilian Steakhouse وايلدفاير" class="hfpxzc"
+[22] href="https://www.google.com/maps/place/Azzurro/data=!4m7!3m6!1s0x3e2f1c6225a68b83:0xff2310bcb67bd67f!8m2!" aria-label="Azzurro" class="hfpxzc"
+[23] href="https://www.google.com/maps/place/Karam+Beirut+Restaurant+-+Riyadh+Tahlia+Street/data=!4m7!3m6!1s0x3" aria-label="Karam Beirut Restaurant - Riyadh Tahlia Street" class="hfpxzc"
+[24] href="https://www.google.com/viewer/chooseprovider?mid=/g/1hc2kv9tm&g2lbs=AIBNGdUdDhXJ6RxjuMnITg-yMdX7DPvR" aria-label="" class="A1zNzb"
+[25] href="https://www.google.com/maps/place/Saudi+Restaurants/data=!4m7!3m6!1s0x3e2f03d29ececefb:0x31bdc333221" aria-label="Saudi Restaurants" class="hfpxzc"
+[26] href="https://www.google.com/viewer/chooseprovider?mid=/g/11nx0k5xq1&g2lbs=AIBNGdVbG3C6HTO8R26G_PrVXh3EiHt" aria-label="" class="A1zNzb"
+[27] href="https://www.google.com/maps/place/Fork+%26+Pipe/data=!4m7!3m6!1s0x3e2ee3883dd91d45:0x4decd29085cc8c5" aria-label="Fork & Pipe" class="hfpxzc"
+[28] href="https://www.google.com/maps/place/COYA/data=!4m7!3m6!1s0x3e2f03f6d321db15:0x73613bfe47ffa74b!8m2!3d2" aria-label="COYA" class="hfpxzc"
+[29] href="https://www.google.com/maps/place/%D8%A8%D8%B1%D8%AC+%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85+%D8%A8%D9%" aria-label="برج الحمام بيسترو" class="hfpxzc"
+
+--- Selector counts ---
+a[href*="/maps/place/"]: 30
+a[href*="maps/place"]: 30
+a.hfpxzc: 30
+a[aria-label]: 32
+div.Nv2PK: 30
+div[jsaction*="mouseover"]: 35
+[role="feed"]: 1
+[role="feed"] > div: 62
+.m6QErb.DxyBCb: 2
+div.m6QErb div.Nv2PK: 30
+a[jsaction]: 44
+div[role="article"]: 30
+
+--- <a> tags with aria-label ---
+[0] label="MYAZU Riyadh" href="https://www.google.com/maps/place/MYAZU+Riyadh/data=!4m7!3m6!1s0x3e2f030b790b8bf1:0x74edaa5821a6451!8m2!3d24.6999984!4d4" class="hfpxzc"
+[1] label="Zafran Indian Kitchen - The View Mall" href="https://www.google.com/maps/place/Zafran+Indian+Kitchen+-+The+View+Mall/data=!4m7!3m6!1s0x3e2f03cd67d5c59f:0x932ea6bf02d" class="hfpxzc"
+[2] label="TOKYO" href="https://www.google.com/maps/place/TOKYO/data=!4m7!3m6!1s0x3e2f02e7e92f9175:0xa66ba432db34a482!8m2!3d24.7181459!4d46.6867" class="hfpxzc"
+[3] label="Lusin Restaurant" href="https://www.google.com/maps/place/Lusin+Restaurant/data=!4m7!3m6!1s0x3e2f033b13274273:0xb625d90cca13f07!8m2!3d24.6978193" class="hfpxzc"
+[4] label="Tilia Restaurant مطعم تيليا" href="https://www.google.com/maps/place/Tilia+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%AA%D9%8A%D9%84%D9%8A%D8%A7%E2%80%AD/data" class="hfpxzc"
+[5] label="JW Steakhouse" href="https://www.google.com/maps/place/JW+Steakhouse/data=!4m7!3m6!1s0x3e2ee312daa8c5df:0x68fa4d7bb60b4785!8m2!3d24.7921827!4" class="hfpxzc"
+[6] label="La Brasserie لابراسيري" href="https://www.google.com/maps/place/La+Brasserie+%D9%84%D8%A7%D8%A8%D8%B1%D8%A7%D8%B3%D9%8A%D8%B1%D9%8A%E2%80%AD/data=!4m7" class="hfpxzc"
+[7] label="Yauatcha Riyadh" href="https://www.google.com/maps/place/Yauatcha+Riyadh/data=!4m7!3m6!1s0x3e2f036f64352a5f:0x8382559aace187e1!8m2!3d24.690014!" class="hfpxzc"
+[8] label="The Med Restaurant - Cantonal Hotel by Warwick Riyadh" href="https://www.google.com/maps/place/The+Med+Restaurant+-+Cantonal+Hotel+by+Warwick+Riyadh/data=!4m7!3m6!1s0x3e2f03002432ee" class="hfpxzc"
+[9] label="Zafran Indian Kitchen - Turki Square" href="https://www.google.com/maps/place/Zafran+Indian+Kitchen+-+Turki+Square/data=!4m7!3m6!1s0x3e2f1cad80c0f04b:0x1dc565fe3913" class="hfpxzc"
+[10] label="PORTERHOUSE" href="https://www.google.com/maps/place/PORTERHOUSE/data=!4m7!3m6!1s0x3e2f0330c7a49039:0xdf3f894ad9ddeb30!8m2!3d24.694002!4d46" class="hfpxzc"
+[11] label="Al Orjouan" href="https://www.google.com/maps/place/Al+Orjouan/data=!4m7!3m6!1s0x3e2f1c623d7139b9:0xa1b8bc81e4082312!8m2!3d24.6635616!4d46" class="hfpxzc"
+[12] label="JW Glass Garden" href="https://www.google.com/maps/place/JW+Glass+Garden/data=!4m7!3m6!1s0x3e2ee38c765cf9e5:0xcdc0cca4defe345c!8m2!3d24.7925578" class="hfpxzc"
+[13] label="مطعم فيش فكتوري للمأكولات البحرية‎" href="https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%81%D9%8A%D8%B4+%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A+%D9%8" class="hfpxzc"
+[14] label="Wildfire Brazilian Steakhouse وايلدفاير" href="https://www.google.com/maps/place/Wildfire+Brazilian+Steakhouse+%D9%88%D8%A7%D9%8A%D9%84%D8%AF%D9%81%D8%A7%D9%8A%D8%B1%E" class="hfpxzc"
+[15] label="Azzurro" href="https://www.google.com/maps/place/Azzurro/data=!4m7!3m6!1s0x3e2f1c6225a68b83:0xff2310bcb67bd67f!8m2!3d24.6653527!4d46.63" class="hfpxzc"
+[16] label="Karam Beirut Restaurant - Riyadh Tahlia Street" href="https://www.google.com/maps/place/Karam+Beirut+Restaurant+-+Riyadh+Tahlia+Street/data=!4m7!3m6!1s0x3e2f030edfd7780d:0x5e" class="hfpxzc"
+[17] label="Saudi Restaurants" href="https://www.google.com/maps/place/Saudi+Restaurants/data=!4m7!3m6!1s0x3e2f03d29ececefb:0x31bdc333221e2b8a!8m2!3d24.69312" class="hfpxzc"
+[18] label="Fork & Pipe" href="https://www.google.com/maps/place/Fork+%26+Pipe/data=!4m7!3m6!1s0x3e2ee3883dd91d45:0x4decd29085cc8c56!8m2!3d24.7924803!4" class="hfpxzc"
+[19] label="COYA" href="https://www.google.com/maps/place/COYA/data=!4m7!3m6!1s0x3e2f03f6d321db15:0x73613bfe47ffa74b!8m2!3d24.7045336!4d46.70588" class="hfpxzc"
+
+--- Left panel children ---
+Panel found: class="m6QErb WNBkOb XiKgde "
+Direct children: 2
+[0] tag=DIV class="m6QErb DxyBCb kA9KIf dS8AEf XiKgde ecceSd " children=5
+[1] tag=DIV class="RiRi5e Hk4XGb Yt0HSb " children=1
