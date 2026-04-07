@@ -19,11 +19,11 @@
 
 **Purpose**: Project initialization, dependencies, and basic file structure
 
-- [ ] T001 Install SaaS dependencies: `@supabase/ssr`, `@supabase/supabase-js`, `apify-client`, `@anthropic-ai/sdk`, `firecrawl`, `resend`, `stripe`, `inngest`, `@whiskeysockets/baileys`, and dev dependencies (`@upstash/redis`) in package.json
-- [ ] T002 Create `.env.example` with all required environment variables (Supabase, Apify, Anthropic, Firecrawl, Stripe, Inngest, Upstash Redis, Encryption key, Firebase) per quickstart.md in .env.example
-- [ ] T003 [P] Create all TypeScript interfaces and database types in src/types/index.ts matching data-model.md entities (Profile, ScrapeJob, Lead, WaSession, EmailAccount, EmailCampaign, AiOperation, StripeEvent)
-- [ ] T004 [P] Create shared TypeScript types and enums (plan tiers, job statuses, lead statuses, outreach statuses, operation types) in src/lib/types.ts
-- [ ] T005 [P] Create project directory structure: src/app/(auth)/, src/app/(dashboard)/, src/app/api/scrape/, src/app/api/ai/, src/app/api/whatsapp/, src/app/api/email/, src/app/api/billing/, src/app/api/webhooks/, src/lib/supabase/, src/lib/scraping/, src/lib/ai/, src/lib/billing/, src/lib/email/, src/lib/whatsapp/, src/lib/inngest/, src/lib/utils/, src/components/nav/, worker/
+- [x] T001 Install SaaS dependencies: `@supabase/ssr`, `@supabase/supabase-js`, `apify-client`, `@anthropic-ai/sdk`, `firecrawl`, `resend`, `stripe`, `inngest`, `@whiskeysockets/baileys`, and dev dependencies (`@upstash/redis`) in package.json
+- [x] T002 Create `.env.example` with all required environment variables (Supabase, Apify, Anthropic, Firecrawl, Stripe, Inngest, Upstash Redis, Encryption key, Firebase) per quickstart.md in .env.example
+- [x] T003 [P] Create all TypeScript interfaces and database types in src/types/index.ts matching data-model.md entities (Profile, ScrapeJob, Lead, WaSession, EmailAccount, EmailCampaign, AiOperation, StripeEvent)
+- [x] T004 [P] Create shared TypeScript types and enums (plan tiers, job statuses, lead statuses, outreach statuses, operation types) in src/lib/types.ts
+- [x] T005 [P] Create project directory structure: src/app/(auth)/, src/app/(dashboard)/, src/app/api/scrape/, src/app/api/ai/, src/app/api/whatsapp/, src/app/api/email/, src/app/api/billing/, src/app/api/webhooks/, src/lib/supabase/, src/lib/scraping/, src/lib/ai/, src/lib/billing/, src/lib/email/, src/lib/whatsapp/, src/lib/inngest/, src/lib/utils/, src/components/nav/, worker/
 
 ---
 
@@ -33,18 +33,18 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T006 Create Supabase browser client using `createBrowserClient` from `@supabase/ssr` in src/lib/supabase/client.ts
-- [ ] T007 [P] Create Supabase server client using `createServerClient` with read-only cookies (`getAll`) in src/lib/supabase/server.ts
-- [ ] T008 [P] Create Supabase middleware utility using `createServerClient` with read/write cookies (`getAll` + `setAll`) for token refresh in src/lib/supabase/middleware.ts
-- [ ] T009 Create Next.js middleware for auth check and token refresh (redirect unauthenticated users to /login, skip public routes /, /login, /signup, /callback, /landing, /api/webhooks/*) in src/middleware.ts
-- [ ] T010 Create SQL migration file with all tables (profiles, scrape_jobs, leads, wa_sessions, email_accounts, email_campaigns, ai_operations, stripe_events), RLS policies, triggers (handle_new_user), and indexes per data-model.md in supabase/migrations/001_initial_schema.sql
-- [ ] T011 [P] Create AES-256 encryption/decryption utility for storing API keys securely using ENCRYPTION_KEY env var in src/lib/utils/crypto.ts
-- [ ] T012 [P] Create plan definitions with limits (Free, Starter, Growth, Agency) for leads, AI credits, WA messages, email sends, and connected accounts per data-model.md plan limits table in src/lib/billing/plans.ts
-- [ ] T013 [P] Create usage checking utility that reads profile usage counters and compares against plan limits in src/lib/billing/usage.ts
-- [ ] T014 [P] Create plan requirement guard functions (checkLeadLimit, checkAiCreditLimit, checkWaMessageLimit, checkEmailSendLimit, checkAccountLimit) that return error responses when limits exceeded in src/lib/billing/guards.ts
-- [ ] T015 [P] Create Inngest client setup with app name and event key configuration in src/lib/inngest/client.ts
-- [ ] T016 Create Inngest API route handler (serves all Inngest functions) in src/app/api/inngest/route.ts
-- [ ] T017 [P] Install and configure shadcn/ui base components (Button, Input, Card, Table, Badge, Dialog, Tabs, Progress, Select, Dropdown, Toast) in src/components/ui/
+- [x] T006 Create Supabase browser client using `createBrowserClient` from `@supabase/ssr` in src/lib/supabase/client.ts
+- [x] T007 [P] Create Supabase server client using `createServerClient` with read-only cookies (`getAll`) in src/lib/supabase/server.ts
+- [x] T008 [P] Create Supabase middleware utility using `createServerClient` with read/write cookies (`getAll` + `setAll`) for token refresh in src/lib/supabase/middleware.ts
+- [x] T009 Create Next.js middleware for auth check and token refresh (redirect unauthenticated users to /login, skip public routes /, /login, /signup, /callback, /landing, /api/webhooks/*) in src/middleware.ts
+- [x] T010 Create SQL migration file with all tables (profiles, scrape_jobs, leads, wa_sessions, email_accounts, email_campaigns, ai_operations, stripe_events), RLS policies, triggers (handle_new_user), and indexes per data-model.md in supabase/migrations/001_initial_schema.sql
+- [x] T011 [P] Create AES-256 encryption/decryption utility for storing API keys securely using ENCRYPTION_KEY env var in src/lib/utils/crypto.ts
+- [x] T012 [P] Create plan definitions with limits (Free, Starter, Growth, Agency) for leads, AI credits, WA messages, email sends, and connected accounts per data-model.md plan limits table in src/lib/billing/plans.ts
+- [x] T013 [P] Create usage checking utility that reads profile usage counters and compares against plan limits in src/lib/billing/usage.ts
+- [x] T014 [P] Create plan requirement guard functions (checkLeadLimit, checkAiCreditLimit, checkWaMessageLimit, checkEmailSendLimit, checkAccountLimit) that return error responses when limits exceeded in src/lib/billing/guards.ts
+- [x] T015 [P] Create Inngest client setup with app name and event key configuration in src/lib/inngest/client.ts
+- [x] T016 Create Inngest API route handler (serves all Inngest functions) in src/app/api/inngest/route.ts
+- [x] T017 [P] Install and configure shadcn/ui base components (Button, Input, Card, Table, Badge, Dialog, Tabs, Progress, Select, Dropdown, Toast) in src/components/ui/
 
 **Checkpoint**: Foundation ready — user story implementation can now begin
 
@@ -58,12 +58,12 @@
 
 ### Implementation for User Story 1
 
-- [ ] T018 [P] [US1] Create signup page with email/password form and Google OAuth button in src/app/(auth)/signup/page.tsx
-- [ ] T019 [P] [US1] Create login page with email/password form and Google OAuth button in src/app/(auth)/login/page.tsx
-- [ ] T020 [US1] Create OAuth callback handler that exchanges auth code and redirects to /dashboard in src/app/(auth)/callback/route.ts
-- [ ] T021 [US1] Create auth route group layout (minimal, no nav bar) in src/app/(auth)/layout.tsx
-- [ ] T022 [US1] Update root layout to include Supabase provider and global styles in src/app/layout.tsx
-- [ ] T023 [US1] Update root page to redirect authenticated users to /dashboard and unauthenticated to /landing in src/app/page.tsx
+- [x] T018 [P] [US1] Create signup page with email/password form and Google OAuth button in src/app/(auth)/signup/page.tsx
+- [x] T019 [P] [US1] Create login page with email/password form and Google OAuth button in src/app/(auth)/login/page.tsx
+- [x] T020 [US1] Create OAuth callback handler that exchanges auth code and redirects to /dashboard in src/app/(auth)/callback/route.ts
+- [x] T021 [US1] Create auth route group layout (minimal, no nav bar) in src/app/(auth)/layout.tsx
+- [x] T022 [US1] Update root layout to include Supabase provider and global styles in src/app/layout.tsx
+- [x] T023 [US1] Update root page to redirect authenticated users to /dashboard and unauthenticated to /landing in src/app/page.tsx
 
 **Checkpoint**: User Story 1 — Users can register, log in, get redirected to dashboard, data isolation via RLS is active
 
