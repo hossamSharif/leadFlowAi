@@ -324,6 +324,25 @@ create trigger profiles_updated_at
   for each row execute function public.update_updated_at();
 
 -- =============================================================================
+-- RPC Functions
+-- =============================================================================
+
+-- Atomically increment a usage counter on profiles
+create or replace function public.increment_usage(
+  p_user_id uuid,
+  p_field text,
+  p_amount integer
+)
+returns void as $$
+begin
+  execute format(
+    'update public.profiles set %I = %I + $1 where id = $2',
+    p_field, p_field
+  ) using p_amount, p_user_id;
+end;
+$$ language plpgsql security definer;
+
+-- =============================================================================
 -- Indexes
 -- =============================================================================
 

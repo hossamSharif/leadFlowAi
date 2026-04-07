@@ -77,16 +77,16 @@
 
 ### Implementation for User Story 2
 
-- [ ] T024 [P] [US2] Create Apify API client wrapper (start actor run, poll status, fetch dataset results) using `apify-client` SDK in src/lib/scraping/apify.ts
-- [ ] T025 [P] [US2] Create Apify output → Lead schema field mapper (title→name, address→address, phone→phone, totalScore→rating, reviewsCount→reviewCount, categoryName→category, location.lat→latitude, location.lng→longitude, url→googleMapsUrl, placeId→placeId) in src/lib/scraping/field-mapper.ts
-- [ ] T026 [US2] Create Inngest function for scraping orchestration: step 1 = start Apify run + save apify_run_id, step 2 = poll until complete, step 3 = fetch dataset + map fields + insert leads + update job status in src/lib/inngest/functions.ts
-- [ ] T027 [US2] Create POST /api/scrape endpoint: validate input, check lead limit via guards, create scrape_job row, trigger Inngest scraping function, return jobId per contracts/api.md in src/app/api/scrape/route.ts
-- [ ] T028 [US2] Create GET /api/scrape/[jobId] endpoint: return job status + leads for the authenticated user per contracts/api.md in src/app/api/scrape/[jobId]/route.ts
-- [ ] T029 [US2] Create GET /api/scrape/jobs endpoint: list user's scrape jobs with pagination (page, limit) per contracts/api.md in src/app/api/scrape/jobs/route.ts
-- [ ] T030 [US2] Adapt existing Excel export utility to work with Supabase Lead schema (fetch leads from Supabase, generate .xlsx with all scraped columns) in src/lib/utils/excel.ts
-- [ ] T031 [US2] Create GET /api/scrape/export/[jobId] endpoint: generate and return Excel file with Content-Disposition header per contracts/api.md in src/app/api/scrape/export/[jobId]/route.ts
-- [ ] T032 [US2] Create POST /api/webhooks/apify endpoint: verify shared secret, update scrape job status on Apify completion callback in src/app/api/webhooks/apify/route.ts
-- [ ] T033 [US2] Create Scraper page with form (business type, location, lead count), job status polling, sortable/filterable data table, and Export to Excel button in src/app/(dashboard)/scraper/page.tsx
+- [x] T024 [P] [US2] Create Apify API client wrapper (start actor run, poll status, fetch dataset results) using `apify-client` SDK in src/lib/scraping/apify.ts
+- [x] T025 [P] [US2] Create Apify output → Lead schema field mapper (title→name, address→address, phone→phone, totalScore→rating, reviewsCount→reviewCount, categoryName→category, location.lat→latitude, location.lng→longitude, url→googleMapsUrl, placeId→placeId) in src/lib/scraping/field-mapper.ts
+- [x] T026 [US2] Create Inngest function for scraping orchestration: step 1 = start Apify run + save apify_run_id, step 2 = poll until complete, step 3 = fetch dataset + map fields + insert leads + update job status in src/lib/inngest/functions.ts
+- [x] T027 [US2] Create POST /api/scrape endpoint: validate input, check lead limit via guards, create scrape_job row, trigger Inngest scraping function, return jobId per contracts/api.md in src/app/api/scrape/route.ts
+- [x] T028 [US2] Create GET /api/scrape/[jobId] endpoint: return job status + leads for the authenticated user per contracts/api.md in src/app/api/scrape/[jobId]/route.ts
+- [x] T029 [US2] Create GET /api/scrape/jobs endpoint: list user's scrape jobs with pagination (page, limit) per contracts/api.md in src/app/api/scrape/jobs/route.ts
+- [x] T030 [US2] Adapt existing Excel export utility to work with Supabase Lead schema (fetch leads from Supabase, generate .xlsx with all scraped columns) in src/lib/utils/excel.ts
+- [x] T031 [US2] Create GET /api/scrape/export/[jobId] endpoint: generate and return Excel file with Content-Disposition header per contracts/api.md in src/app/api/scrape/export/[jobId]/route.ts
+- [x] T032 [US2] Create POST /api/webhooks/apify endpoint: verify shared secret, update scrape job status on Apify completion callback in src/app/api/webhooks/apify/route.ts
+- [x] T033 [US2] Create Scraper page with form (business type, location, lead count), job status polling, sortable/filterable data table, and Export to Excel button in src/app/(dashboard)/scraper/page.tsx
 
 **Checkpoint**: User Story 2 — Users can scrape leads via Apify, view results in data table, export to Excel
 
@@ -100,11 +100,11 @@
 
 ### Implementation for User Story 9
 
-- [ ] T034 [P] [US9] Create sidebar/top navigation component with links to Scraper, AI Studio, WhatsApp, Email, Settings, and active plan badge in src/components/nav/sidebar.tsx
-- [ ] T035 [P] [US9] Create usage meter component (visual progress bar showing used/limit for a resource) in src/components/nav/usage-meter.tsx
-- [ ] T036 [US9] Create dashboard route group layout with persistent navigation sidebar and user menu in src/app/(dashboard)/layout.tsx
-- [ ] T037 [US9] Create GET /api/billing/usage endpoint: return current plan, usage counters vs limits, cycle reset date, and connected account counts per contracts/api.md in src/app/api/billing/usage/route.ts
-- [ ] T038 [US9] Create dashboard overview page with plan usage meters (leads, AI credits, WA messages, email sends), recent scrape jobs list, active campaigns, and quick action buttons (New Scrape, AI Studio, Connect WhatsApp) in src/app/(dashboard)/dashboard/page.tsx
+- [x] T034 [P] [US9] Create sidebar/top navigation component with links to Scraper, AI Studio, WhatsApp, Email, Settings, and active plan badge in src/components/nav/sidebar.tsx
+- [x] T035 [P] [US9] Create usage meter component (visual progress bar showing used/limit for a resource) in src/components/nav/usage-meter.tsx
+- [x] T036 [US9] Create dashboard route group layout with persistent navigation sidebar and user menu in src/app/(dashboard)/layout.tsx
+- [x] T037 [US9] Create GET /api/billing/usage endpoint: return current plan, usage counters vs limits, cycle reset date, and connected account counts per contracts/api.md in src/app/api/billing/usage/route.ts
+- [x] T038 [US9] Create dashboard overview page with plan usage meters (leads, AI credits, WA messages, email sends), recent scrape jobs list, active campaigns, and quick action buttons (New Scrape, AI Studio, Connect WhatsApp) in src/app/(dashboard)/dashboard/page.tsx
 
 **Checkpoint**: User Story 9 — Navigation and dashboard provide the shell for all features
 
@@ -118,12 +118,12 @@
 
 ### Implementation for User Story 3
 
-- [ ] T039 [P] [US3] Create Claude API client wrapper with structured output support (JSON schema), model selection (Sonnet/Opus), token counting, and rate limit handling in src/lib/ai/claude.ts
-- [ ] T040 [US3] Create lead cleaning logic: accept natural language prompt + leads batch, send to Claude Sonnet with structured output schema (action: keep/update/flag/remove per lead, changes object, reason), return structured results in src/lib/ai/cleaner.ts
-- [ ] T041 [US3] Create Inngest function for AI cleaning: step through lead batches, call cleaner for each batch, update lead fields (clean_status, priority, phone_formatted, email_valid, is_duplicate, clean_changes), log AI operation, increment ai_credits_used_this_cycle in src/lib/inngest/functions.ts (add to existing file)
-- [ ] T042 [US3] Create POST /api/ai/clean endpoint: validate input, check AI credit limit, trigger Inngest cleaning function, return operationId per contracts/api.md in src/app/api/ai/clean/route.ts
-- [ ] T043 [US3] Create GET /api/ai/clean/[operationId] endpoint: return cleaning progress and results (removed, fixed, flagged, unchanged counts + per-lead changes) per contracts/api.md in src/app/api/ai/clean/[operationId]/route.ts
-- [ ] T044 [US3] Create AI Studio page with tabs (Clean, Research, Craft). Implement Clean tab: job selector, natural language prompt input, quick action chips (Remove duplicates, Fix phone formats, Validate emails, Remove no-contact, Flag low-rated), before/after diff view with color-coded changes, Accept All / Undo All buttons in src/app/(dashboard)/ai-studio/page.tsx
+- [x] T039 [P] [US3] Create Claude API client wrapper with structured output support (JSON schema), model selection (Sonnet/Opus), token counting, and rate limit handling in src/lib/ai/claude.ts
+- [x] T040 [US3] Create lead cleaning logic: accept natural language prompt + leads batch, send to Claude Sonnet with structured output schema (action: keep/update/flag/remove per lead, changes object, reason), return structured results in src/lib/ai/cleaner.ts
+- [x] T041 [US3] Create Inngest function for AI cleaning: step through lead batches, call cleaner for each batch, update lead fields (clean_status, priority, phone_formatted, email_valid, is_duplicate, clean_changes), log AI operation, increment ai_credits_used_this_cycle in src/lib/inngest/functions.ts (add to existing file)
+- [x] T042 [US3] Create POST /api/ai/clean endpoint: validate input, check AI credit limit, trigger Inngest cleaning function, return operationId per contracts/api.md in src/app/api/ai/clean/route.ts
+- [x] T043 [US3] Create GET /api/ai/clean/[operationId] endpoint: return cleaning progress and results (removed, fixed, flagged, unchanged counts + per-lead changes) per contracts/api.md in src/app/api/ai/clean/[operationId]/route.ts
+- [x] T044 [US3] Create AI Studio page with tabs (Clean, Research, Craft). Implement Clean tab: job selector, natural language prompt input, quick action chips (Remove duplicates, Fix phone formats, Validate emails, Remove no-contact, Flag low-rated), before/after diff view with color-coded changes, Accept All / Undo All buttons in src/app/(dashboard)/ai-studio/page.tsx
 
 **Checkpoint**: User Story 3 — Users can clean leads with AI using prompts or quick actions, review diffs, accept/undo
 

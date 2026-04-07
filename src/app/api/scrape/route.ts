@@ -1,49 +1,67 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { v4 as uuid } from 'uuid';
-import { getDB } from '@/lib/db';
-import { scrapeGoogleMaps } from '@/lib/scraper';
-
-export const maxDuration = 300; // 5 min timeout
+import { createClient } from '@/lib/supabase/server';
+import { checkLeadLimit } from '@/lib/billing/guards';
+import { inngest } from '@/lib/inngest/client';
 
 export async function POST(req: NextRequest) {
   try {
-    const { query, location, maxLeads: rawMaxLeads } = await req.json();
+    const supabase = await createClient();
+    const { data: { user }, error: authError } = await supabase.auth.getUser();
 
-    if (!query || !location) {
-      return NextResponse.json(
-        { error: 'Both query and location are required' },
-        { status: 400 }
-      );
+    if (authError || !user) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
-    // Validate and clamp maxLeads (5-500, default 50)
+    const body = await req.json();
+    const { query, location, maxLeads: rawMaxLeads } = body;
+
+    if (!query || typeof query !== 'string' || !location || typeof location !== 'string') {
+      return NextResponse.json({ error: 'Both query and location are required' }, { status: 400 });
+    }
+
     let maxLeads = 50;
     if (rawMaxLeads !== undefined) {
       maxLeads = Math.max(5, Math.min(500, Math.round(Number(rawMaxLeads) || 50)));
     }
 
-    const db = getDB();
-    const jobId = uuid();
+    // Check plan limit
+    const guard = await checkLeadLimit(user.id, maxLeads);
+    if (!guard.allowed) {
+      return guard.response!;
+    }
 
-    // Create job record
-    db.prepare('INSERT INTO jobs (id, query, location, status, max_leads) VALUES (?, ?, ?, ?, ?)')
-      .run(jobId, query, location, 'pending', maxLeads);
+    // Create scrape job
+    const { data: job, error: insertError } = await supabase
+      .from('scrape_jobs')
+      .insert({
+        user_id: user.id,
+        query,
+        location,
+        max_leads: maxLeads,
+        status: 'pending',
+      })
+      .select('id')
+      .single();
 
-    // Start scraping in background (fire-and-forget)
-    scrapeGoogleMaps(jobId, query, location, maxLeads).catch((err) => {
-      console.error(`[${jobId}] Scraping error:`, err);
+    if (insertError || !job) {
+      return NextResponse.json({ error: 'Failed to create scrape job' }, { status: 500 });
+    }
+
+    // Trigger Inngest scraping function
+    await inngest.send({
+      name: 'scrape/start',
+      data: {
+        jobId: job.id,
+        userId: user.id,
+        query,
+        location,
+        maxLeads,
+      },
     });
 
-    return NextResponse.json({
-      jobId,
-      status: 'started',
-      message: `Scraping "${query}" in "${location}"...`,
-    });
+    return NextResponse.json({ jobId: job.id, status: 'pending' });
   } catch (error) {
     console.error('Scrape API error:', error);
-    return NextResponse.json(
-      { error: 'Failed to start scraping' },
-      { status: 500 }
-    );
+    return NextResponse.json({ error: 'Failed to start scraping' }, { status: 500 });
   }
 }
