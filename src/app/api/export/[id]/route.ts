@@ -30,7 +30,7 @@ export async function GET(
     const safeLocation = (job.location || 'export').replace(/[^a-zA-Z0-9]/g, '-');
     const filename = `${safeQuery}-${safeLocation}-${Date.now()}.xlsx`;
 
-    return new NextResponse(buffer, {
+    return new NextResponse(buffer as unknown as BodyInit, {
       headers: {
         'Content-Type':
           'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',

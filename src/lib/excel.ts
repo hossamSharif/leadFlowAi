@@ -28,6 +28,9 @@ export async function generateExcel(jobId: string): Promise<Buffer> {
     { header: 'Website', key: 'website', width: 35 },
     { header: 'Address', key: 'address', width: 45 },
     { header: 'Google Maps', key: 'googleUrl', width: 50 },
+    { header: 'Outreach Status', key: 'outreachStatus', width: 16 },
+    { header: 'Has WhatsApp', key: 'hasWhatsapp', width: 14 },
+    { header: 'Message Sent At', key: 'messageSentAt', width: 22 },
   ];
 
   // Style header
@@ -53,6 +56,9 @@ export async function generateExcel(jobId: string): Promise<Buffer> {
       website: lead.website,
       address: lead.address,
       googleUrl: lead.google_maps_url,
+      outreachStatus: lead.outreach_status || 'pending',
+      hasWhatsapp: lead.has_whatsapp === 1 ? 'Yes' : lead.has_whatsapp === 0 ? 'No' : 'Unknown',
+      messageSentAt: lead.message_sent_at ? new Date(lead.message_sent_at).toLocaleString() : '',
     });
 
     row.font = { size: 10, name: 'Arial' };
@@ -70,7 +76,7 @@ export async function generateExcel(jobId: string): Promise<Buffer> {
   if (leads.length > 0) {
     sheet.autoFilter = {
       from: { row: 1, column: 1 },
-      to: { row: leads.length + 1, column: 9 },
+      to: { row: leads.length + 1, column: 12 },
     };
   }
 

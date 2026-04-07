@@ -15,3 +15,21 @@ export async function GET() {
     return NextResponse.json({ error: 'Failed to fetch jobs' }, { status: 500 });
   }
 }
+
+// DELETE /api/jobs — Delete all jobs and leads
+export async function DELETE() {
+  try {
+    const db = getDB();
+
+    const deleteAll = db.transaction(() => {
+      db.prepare('DELETE FROM leads').run();
+      db.prepare('DELETE FROM jobs').run();
+    });
+    deleteAll();
+
+    return NextResponse.json({ success: true });
+  } catch (error) {
+    console.error('Delete all jobs error:', error);
+    return NextResponse.json({ error: 'Failed to delete jobs' }, { status: 500 });
+  }
+}

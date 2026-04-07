@@ -7,7 +7,7 @@ export const maxDuration = 300; // 5 min timeout
 
 export async function POST(req: NextRequest) {
   try {
-    const { query, location } = await req.json();
+    const { query, location, maxLeads: rawMaxLeads } = await req.json();
 
     if (!query || !location) {
       return NextResponse.json(
@@ -16,15 +16,21 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    // Validate and clamp maxLeads (5-500, default 50)
+    let maxLeads = 50;
+    if (rawMaxLeads !== undefined) {
+      maxLeads = Math.max(5, Math.min(500, Math.round(Number(rawMaxLeads) || 50)));
+    }
+
     const db = getDB();
     const jobId = uuid();
 
     // Create job record
-    db.prepare('INSERT INTO jobs (id, query, location, status) VALUES (?, ?, ?, ?)')
-      .run(jobId, query, location, 'pending');
+    db.prepare('INSERT INTO jobs (id, query, location, status, max_leads) VALUES (?, ?, ?, ?, ?)')
+      .run(jobId, query, location, 'pending', maxLeads);
 
     // Start scraping in background (fire-and-forget)
-    scrapeGoogleMaps(jobId, query, location).catch((err) => {
+    scrapeGoogleMaps(jobId, query, location, maxLeads).catch((err) => {
       console.error(`[${jobId}] Scraping error:`, err);
     });
 

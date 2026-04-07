@@ -1,7 +1,28 @@
 node_modules/
 .next/
+dist/
+build/
 data/*.db
+data/debug/
 exports/*.xlsx
 *.tsbuildinfo
+*.log
 .env
 .env.local
+.env.*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+data/wa-session/
+data/outreach-images/
+
+# Keep .env.example tracked
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/

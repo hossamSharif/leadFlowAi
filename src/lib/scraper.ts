@@ -139,7 +139,8 @@ async function debugDomDump(page: Page, jobId: string, step: string) {
 export async function scrapeGoogleMaps(
   jobId: string,
   query: string,
-  location: string
+  location: string,
+  maxLeads: number = 50
 ): Promise<ScrapedBusiness[]> {
   const db = getDB();
   let browser: Browser | null = null;
@@ -379,6 +380,12 @@ export async function scrapeGoogleMaps(
       // Count results
       const currentCount = await page.locator(cardSelector).count();
 
+      // Stop scrolling if we have enough cards
+      if (currentCount >= maxLeads) {
+        console.log(`[${jobId}] Reached maxLeads target (${currentCount} >= ${maxLeads}), stopping scroll`);
+        break;
+      }
+
       if (currentCount === previousCount) {
         noChangeCount++;
         if (noChangeCount >= 3) break;
@@ -406,14 +413,15 @@ export async function scrapeGoogleMaps(
     }
 
     const results: ScrapedBusiness[] = [];
+    const cardsToExtract = Math.min(totalCards, maxLeads);
 
-    updateProgress(db, jobId, 30, totalCards, `extracting details from ${totalCards} businesses...`);
+    updateProgress(db, jobId, 30, cardsToExtract, `extracting details from ${cardsToExtract} businesses...`);
 
-    console.log(`[${jobId}] Starting extraction of ${totalCards} businesses`);
+    console.log(`[${jobId}] Starting extraction of ${cardsToExtract} businesses (maxLeads: ${maxLeads})`);
 
     // First, collect all card URLs and basic info from the results list
     const cardData: Array<{ href: string; label: string }> = [];
-    for (let i = 0; i < totalCards; i++) {
+    for (let i = 0; i < cardsToExtract; i++) {
       const card = cards.nth(i);
       const href = await card.getAttribute('href').catch(() => '') || '';
       const label = await card.getAttribute('aria-label').catch(() => '') || '';
@@ -538,8 +546,8 @@ export async function scrapeGoogleMaps(
         continue;
       }
 
-      const pct = 30 + ((i + 1) / cardData.length) * 65;
-      updateProgress(db, jobId, Math.round(pct), cardData.length, `extracted ${results.length}/${cardData.length} businesses`);
+      const pct = 30 + ((i + 1) / cardsToExtract) * 65;
+      updateProgress(db, jobId, Math.round(pct), cardsToExtract, `extracted ${results.length}/${cardsToExtract} businesses`);
     }
 
     // Close the detail page
@@ -615,7 +623,7 @@ async function extractBusinessDetails(page: Page, jobId?: string, cardIndex?: nu
     ];
 
     for (const sel of nameSelectors) {
-      name = await page.locator(sel).first().textContent({ timeout: t }).catch(() => '');
+      name = await page.locator(sel).first().textContent({ timeout: t }).catch(() => '') || '';
       if (name) {
         log(`Name found with "${sel}": "${name.trim().slice(0, 40)}"`);
         break;
